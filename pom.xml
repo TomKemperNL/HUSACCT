@@ -24,7 +24,7 @@
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-imaging</artifactId>
-            <version>1.0-alpha2</version>
+            <version>1.0.0-alpha6</version>
         </dependency>
 
         <!-- https://mvnrepository.com/artifact/org.antlr/antlr4 -->
@@ -151,10 +151,6 @@
         <repository>
             <id>local-maven-repo</id>
             <url>file:///${project.basedir}/local-maven-repo</url>
-        </repository>
-        <repository>
-            <id>Consol</id>
-            <url>http://labs.consol.de/maven/repository/</url>
         </repository>
     </repositories>
 
